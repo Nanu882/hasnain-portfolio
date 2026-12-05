@@ -1,0 +1,472 @@
+
+/* ===== GLOBAL DESIGN ===== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #080f1e;
+    color: #f8fafc;
+    font-family: Arial, sans-serif;
+    line-height: 1.7;
+    padding: 20px;
+    transition: 0.3s;
+}
+
+.container {
+    max-width: 1100px;
+    margin: 20px auto;
+    padding: 35px;
+    background: #111c30;
+    border: 1px solid #263750;
+    border-radius: 18px;
+}
+
+/* ===== HEADINGS ===== */
+
+h1 {
+    color: #38bdf8;
+    font-size: 48px;
+    line-height: 1.2;
+}
+
+h2 {
+    color: #60a5fa;
+    margin-bottom: 18px;
+}
+
+h3 {
+    color: #38bdf8;
+}
+
+p {
+    color: #cbd5e1;
+    font-size: 16px;
+    margin-bottom: 12px;
+}
+
+/* ===== NAVBAR ===== */
+
+nav {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    flex-wrap: wrap;
+    gap: 22px;
+    padding-bottom: 22px;
+    border-bottom: 1px solid #263750;
+}
+
+nav h2 {
+    color: #38bdf8;
+    margin: 0 auto 0 0;
+    font-size: 26px;
+}
+
+nav a {
+    color: #e2e8f0;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #38bdf8;
+}
+
+/* ===== BUTTONS ===== */
+
+button {
+    background: #0284c7;
+    color: white;
+    padding: 11px 20px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #38bdf8;
+    color: #082f49;
+    transform: translateY(-2px);
+}
+
+.theme-btn {
+    background: #263750;
+    border: 1px solid #38bdf8;
+}
+
+/* ===== HERO SECTION ===== */
+
+.hero {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 45px;
+    padding: 85px 15px;
+}
+
+.hero-text {
+    flex: 1;
+}
+
+.hero-text > p:first-child {
+    color: #38bdf8;
+    letter-spacing: 4px;
+    font-weight: bold;
+}
+
+.hero-text h1 {
+    margin: 15px 0;
+}
+
+.hero-text h2 {
+    font-size: 23px;
+    color: #94a3b8;
+}
+
+.hero-image img {
+    width: 260px;
+    height: 260px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 4px solid #38bdf8;
+    box-shadow: 0 0 30px #0284c755;
+}
+
+.hero-btn {
+    display: inline-block;
+    background: #0284c7;
+    color: white;
+    text-decoration: none;
+    padding: 12px 23px;
+    border-radius: 8px;
+    margin: 12px 8px 0 0;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.hero-btn:hover {
+    background: #38bdf8;
+    color: #082f49;
+    transform: translateY(-3px);
+}
+
+.secondary {
+    background: #263750;
+}
+
+/* ===== CLOCK ===== */
+
+.clock-box {
+    margin-top: 25px;
+    padding: 15px 22px;
+    background: #1b2a42;
+    border: 1px solid #334765;
+    border-radius: 12px;
+    display: inline-block;
+}
+
+.clock-box h3 {
+    color: #38bdf8;
+}
+
+.clock-box h2 {
+    color: white;
+    font-size: 25px;
+    margin: 0;
+}
+
+/* ===== SECTIONS ===== */
+
+section:not(.hero) {
+    padding: 40px 10px;
+    margin-top: 15px;
+    border-top: 1px solid #263750;
+    scroll-margin-top: 20px;
+}
+
+/* ===== SKILLS ===== */
+
+.skills-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    margin-top: 25px;
+}
+
+.skill-card {
+    background: #1b2a42;
+    padding: 25px;
+    border: 1px solid #334765;
+    border-radius: 14px;
+    transition: 0.3s;
+}
+
+.skill-card:hover {
+    transform: translateY(-6px);
+    border-color: #38bdf8;
+}
+
+.skill-card h3 {
+    margin-bottom: 10px;
+}
+
+/* ===== PROJECTS ===== */
+
+.projects-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    margin-top: 25px;
+}
+
+.project-card {
+    background: #1b2a42;
+    padding: 25px;
+    border-radius: 14px;
+    border: 1px solid #334765;
+    transition: 0.3s;
+}
+
+.project-card:hover {
+    transform: translateY(-6px);
+    border-color: #38bdf8;
+}
+
+.project-card h3 {
+    margin-bottom: 12px;
+}
+
+.project-card p {
+    line-height: 1.7;
+}
+
+.project-btn,
+.contact-btn {
+    display: inline-block;
+    margin-top: 12px;
+    padding: 11px 20px;
+    background: #0284c7;
+    color: white;
+    text-decoration: none;
+    border-radius: 8px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.project-btn:hover,
+.contact-btn:hover {
+    background: #38bdf8;
+    color: #082f49;
+}
+
+/* ===== CALCULATOR ===== */
+
+#calculator,
+#todo-app {
+    background: #1b2a42;
+    padding: 25px;
+    border: 1px solid #334765;
+    border-radius: 14px;
+    text-align: center;
+}
+
+#calculator input,
+#todo-app input {
+    max-width: 100%;
+    padding: 12px;
+    margin: 8px;
+    border: 1px solid #475569;
+    border-radius: 8px;
+    font-size: 15px;
+}
+
+#calculator input {
+    width: 180px;
+}
+
+#calculator button,
+#todo-app button {
+    margin: 5px;
+}
+
+#result {
+    color: white;
+    margin-top: 20px;
+}
+
+/* ===== TO-DO LIST ===== */
+
+#todo-app input {
+    width: 60%;
+}
+
+#taskList {
+    list-style: none;
+    padding: 0;
+}
+
+#taskList li {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 10px;
+    color: white;
+    padding: 12px 15px;
+    margin: 12px 0;
+    background: #263750;
+    border-radius: 8px;
+}
+
+#taskList li button {
+    flex-shrink: 0;
+}
+
+.completed {
+    opacity: 0.5;
+}
+
+/* ===== FOOTER ===== */
+
+footer {
+    text-align: center;
+    padding: 35px 15px;
+    margin: 30px auto 0;
+    max-width: 1100px;
+    background: #111c30;
+    border: 1px solid #263750;
+    border-radius: 15px;
+}
+
+footer h3 {
+    font-size: 24px;
+}
+
+.social-links {
+    margin: 18px 0;
+}
+
+.social-links a {
+    color: #38bdf8;
+    text-decoration: none;
+    margin: 0 12px;
+}
+
+.social-links a:hover {
+    color: white;
+}
+
+.copyright {
+    color: #94a3b8;
+    font-size: 13px;
+}
+
+/* ===== LIGHT MODE ===== */
+
+.light-mode {
+    background: #eaf1f8;
+    color: #0f172a;
+}
+
+.light-mode .container,
+.light-mode footer {
+    background: white;
+}
+
+.light-mode p {
+    color: #475569;
+}
+
+.light-mode nav a {
+    color: #0f172a;
+}
+
+.light-mode .skill-card,
+.light-mode .project-card,
+.light-mode #calculator,
+.light-mode #todo-app,
+.light-mode .clock-box {
+    background: #f1f5f9;
+}
+
+.light-mode .clock-box h2,
+.light-mode #result {
+    color: #0f172a;
+}
+
+.light-mode #taskList li {
+    color: #0f172a;
+    background: #e2e8f0;
+}
+
+/* ===== MOBILE RESPONSIVE ===== */
+
+@media (max-width: 700px) {
+
+    body {
+        padding: 10px;
+    }
+
+    .container {
+        width: 100%;
+        padding: 18px;
+        margin: 10px auto;
+    }
+
+    nav {
+        justify-content: center;
+        gap: 15px;
+    }
+
+    nav h2 {
+        width: 100%;
+        text-align: center;
+        margin: 0;
+    }
+
+    .hero {
+        flex-direction: column-reverse;
+        text-align: center;
+        padding: 50px 5px;
+        gap: 25px;
+    }
+
+    .hero-text h1 {
+        font-size: 35px;
+    }
+
+    .hero-image img {
+        width: 175px;
+        height: 175px;
+    }
+
+    .skills-grid,
+    .projects-grid {
+        grid-template-columns: 1fr;
+    }
+
+    #todo-app input {
+        width: 100%;
+        margin: 10px 0;
+    }
+
+    #calculator input {
+        width: 100%;
+        margin: 8px 0;
+    }
+
+    footer {
+        padding: 25px 10px;
+    }
+}

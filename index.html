@@ -1,0 +1,203 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+<title>Hasnain Jamshed | Web Developer Portfolio</title>
+
+<meta name="description" content="Welcome to Hasnain Jamshed's portfolio. Explore my web development projects, skills and creative work.">
+
+<meta name="author" content="Hasnain Jamshed">
+
+<meta name="theme-color" content="#080f1e">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<main class="container">
+
+    <!-- NAVBAR -->
+    <nav>
+        <h2>Hasnain.dev</h2>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+        <button onclick="changeTheme()" class="theme-btn">
+    Change Theme
+</button>
+    </nav>
+
+    <!-- HERO SECTION -->
+    <section class="hero" id="home">
+
+        <div class="hero-text">
+            <p>HELLO, I'M</p>
+
+            <h1>Hasnain Jamshed</h1>
+
+            <h2>Future Web & App Developer</h2>
+
+            <p>
+                I am learning web development
+                and building my digital future.
+            </p>
+
+            <button onclick="showMessage()" class="hero-btn">
+    Hire Me
+</button>
+<div class="clock-box">
+    <h3>Current Time</h3>
+    <h2 id="clock">00:00:00</h2>
+</div>
+<p id="message"></p>
+            
+        
+
+            <a href="#skills" class="hero-btn secondary">
+                My Skills
+            </a>
+        </div>
+
+        <div class="hero-image">
+            <img src="./myphoto.jpg.jpeg"
+                 alt="Hasnain's Profile Photo">
+        </div>
+
+    </section>
+
+    <!-- ABOUT SECTION -->
+    <section id="about">
+        <h2>About Me</h2>
+
+        <p>
+            I want to become a professional
+            web and app developer.
+        </p>
+    </section>
+
+    <!-- SKILLS SECTION -->
+    <section id="skills">
+        <h2>My Skills</h2>
+
+        <div class="skills-grid">
+
+            <div class="skill-card">
+                <h3>Video Editing</h3>
+                <p>Creative video editing skills.</p>
+            </div>
+
+            <div class="skill-card">
+                <h3>Web Development</h3>
+                <p>Currently learning HTML and CSS.</p>
+            </div>
+
+            <div class="skill-card">
+                <h3>App Development</h3>
+                <p>Building my development skills.</p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- PROJECTS SECTION -->
+    <section id="projects">
+        <h2>My Projects</h2>
+
+        <div class="projects-grid">
+
+            <div class="project-card">
+                <h3>My First Website</h3>
+                <p>My first personal website built using HTML and CSS.</p>
+                <a href="#home" class="project-btn">View Project</a>
+            </div>
+
+            <div class="project-card">
+                <h3>Video Editing</h3>
+                <p>Creative short-form video editing projects.</p>
+            </div>
+
+            <div class="project-card">
+                <h3>Future App</h3>
+                <p>Learning to build my first mobile application.</p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- FAVOURITE WEBSITE -->
+    <section>
+        <h2>My Favourite Website</h2>
+        <a href="https://www.google.com">Visit Google</a>
+    </section>
+
+    <!-- CONTACT SECTION -->
+    <section id="contact">
+        <h2>Contact Me</h2>
+
+        <a class="contact-btn"
+           href="mailto:YOUR-EMAIL@gmail.com">
+            Contact Me
+        </a>
+    </section>
+    <section id="calculator">
+    <h2>My Calculator</h2>
+
+    <input type="number" id="num1" placeholder="First Number">
+
+    <input type="number" id="num2" placeholder="Second Number">
+
+    <br><br>
+
+    <button onclick="calculate('+')">+</button>
+    <button onclick="calculate('-')">-</button>
+    <button onclick="calculate('*')">×</button>
+    <button onclick="calculate('/')">÷</button>
+    <button onclick="clearCalculator()">Clear</button>
+
+    <h3 id="result">Result: 0</h3>
+</section>
+
+<section id="todo-app">
+    <h2>My To-Do List</h2>
+
+    <input
+        type="text"
+        id="taskInput"
+        placeholder="Enter your task..."
+    >
+
+    <button onclick="addTask()">Add Task</button>
+<p id="taskCounter">Total Tasks: 0</p>
+<p id="completedCounter">Completed Tasks: 0</p>
+    <ul id="taskList"></ul>
+</section>
+
+</main>
+
+<!-- FOOTER -->
+<footer>
+    <h3>Hasnain.dev</h3>
+
+    <p>Learning Today, Building Tomorrow.</p>
+
+    <div class="social-links">
+        <a href="https://github.com/">GitHub</a>
+        <a href="https://www.linkedin.com/">LinkedIn</a>
+    </div>
+
+    <p class="copyright">
+        © 2026 Hasnain Jamshed. All Rights Reserved.
+    </p>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
+
